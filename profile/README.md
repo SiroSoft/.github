@@ -48,3 +48,5 @@ penetration test has been run recently.
 Questions, feedback and "I tried to install it and got stuck" reports are
 welcome in [Discussions](https://github.com/SiroSoft/SiroPHP/discussions) —
 especially the stuck reports. They are how the install path gets better.
+
+Contact: [founder@sirophp.com](mailto:founder@sirophp.com)
