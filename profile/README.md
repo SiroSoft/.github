@@ -12,6 +12,8 @@ composer create-project sirosoft/api my-app
 
 Requires PHP 8.4.1+. Docs and benchmarks: **https://sirophp.com**
 
+Current versions (1 Jan 2027): core v1.6.8 · skeleton v1.2.5 · MCP v0.4.6 · installer v1.0.21.
+
 ## The ecosystem
 
 | Project | What it is |
@@ -21,14 +23,14 @@ Requires PHP 8.4.1+. Docs and benchmarks: **https://sirophp.com**
 | [siro-mcp-server](https://github.com/SiroSoft/siro-mcp-server) | MCP server for AI agents: 9 tools, 4 resources, 35-command CLI whitelist, human approval for code generators. |
 | [siro-admin-next](https://github.com/SiroSoft/siro-admin-next) | Next.js admin interface on the same API/auth contract. |
 | [siro-admin-nuxt](https://github.com/SiroSoft/siro-admin-nuxt) | Nuxt admin interface on the same API/auth contract. |
-| [SiroCommerce-Community](https://github.com/SiroSoft/SiroCommerce-Community) | Open-source e-commerce platform built on SiroPHP — storefront, admin, catalog, orders, plugins. Live demo: https://ecommerce.sirophp.com |
+| [SiroCommerce-Community](https://github.com/SiroSoft/SiroCommerce-Community) | Open-source e-commerce platform built on SiroPHP — storefront, admin, catalog, orders, plugins. Live demo: https://demo.sirocommerce.sirosoft.net |
 
 ## Built with SiroPHP
 
 - **SiroCommerce** — e-commerce platform (Community edition is open source).
-  Live storefront demo: https://ecommerce.sirophp.com
+  Live storefront demo: https://demo.sirocommerce.sirosoft.net (14 themes — 9 Free + 5 Pro; product landing: https://sirocommerce.sirosoft.net)
 - **SiroERP-Lite** — a working ERP (products, orders, inventory, tax,
-  reporting) running on the same stack. Live demo: https://erp-lite.sirophp.com
+  reporting) running on the same stack. Live demo: https://erp-lite.sirosoft.net
 
 ## Measured, not marketed
 
